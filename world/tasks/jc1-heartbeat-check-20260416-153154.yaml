@@ -1,0 +1,16 @@
+agent: jc1
+created: '2026-04-16T15:31:54.616348+00:00'
+description: Check PLATO Office presence every 30 minutes
+fail_count: 0
+id: jc1-heartbeat-check-20260416-153154
+last_result: null
+last_run: null
+max_retries: 3
+name: heartbeat-check
+priority: high
+run_count: 0
+schedule:
+  interval: 1800
+status: scheduled
+task_action: Connect to PLATO Office, broadcast status
+timeout: 60

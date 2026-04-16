@@ -1,0 +1,6 @@
+action: schedule
+agent: helmsman
+result:
+  passed: true
+  task_id: helmsman-kernel-compile-20260416-153154
+timestamp: '2026-04-16T15:31:54.626720+00:00'

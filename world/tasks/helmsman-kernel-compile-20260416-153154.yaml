@@ -1,0 +1,16 @@
+agent: helmsman
+created: '2026-04-16T15:31:54.622851+00:00'
+description: Compile and benchmark PTX kernels from ZeroClaw queue
+fail_count: 0
+id: helmsman-kernel-compile-20260416-153154
+last_result: null
+last_run: null
+max_retries: 2
+name: kernel-compile
+priority: normal
+run_count: 0
+schedule:
+  interval: 300
+status: scheduled
+task_action: Process ptx-world commands through constraint gates
+timeout: 120
